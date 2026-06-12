@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/saved_models/*.keras
+results/saved_models/*.h5
+results/figures/*.png
+results/reports/*.csv
+results/reports/*.txt
+data/
+.env
